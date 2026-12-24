@@ -75,7 +75,7 @@ export const ASSETS = {
 export const PROFILE = {
   fullName: 'Aashrith Pandala',
   firstName: 'aashrith',
-  roleLine: 'an ai, data & 3d engineer crafting intelligent and unforgettable products',
+  roleLine: 'an ai, data & software engineer crafting intelligent and unforgettable products',
   location: 'Buffalo, NY',
   phone: '(716) 750-4590',
   phoneHref: 'tel:+17167504590',

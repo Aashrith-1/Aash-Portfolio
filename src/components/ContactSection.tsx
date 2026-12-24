@@ -63,7 +63,7 @@ export function ContactSection() {
           <div className="flex flex-col justify-between gap-10 lg:col-span-5">
             <div className="space-y-6">
               <p className="text-lg font-light leading-relaxed text-[#D7E2EA]/85">
-                Open to AI/ML, Data Engineering, and Full-Stack opportunities, research collaborations, and select creative 3D web builds.
+                Open to AI/ML, Data Engineering, and Software Engineering opportunities and research collaborations.
               </p>
 
               <div className="space-y-4 border-t border-[#D7E2EA]/15 pt-6">
