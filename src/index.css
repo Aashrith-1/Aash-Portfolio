@@ -111,3 +111,11 @@
     animation: none;
   }
 }
+
+@keyframes nav-shimmer {
+  0% { transform: translateX(0) skewX(-12deg); }
+  55%, 100% { transform: translateX(420%) skewX(-12deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [style*="nav-shimmer"] { animation: none !important; }
+}
