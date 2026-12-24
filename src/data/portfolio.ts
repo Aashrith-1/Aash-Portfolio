@@ -69,7 +69,7 @@ export const ASSETS = {
   thyroAi: '/src/assets/images/project_thyroai_main_1798080211861.jpg',
   pipelineDetail: '/src/assets/images/project_pipeline_detail_1798080210839.jpg',
   neuralDetail: '/src/assets/images/project_neural_detail_1798080212705.jpg',
-  resumePdf: '/assets/aistudio/Resume__35b2ecf5.pdf',
+  resumePdf: '/resume/Aashrith_Pandala_Resume.pdf',
 } as const;
 
 export const PROFILE = {
@@ -82,7 +82,7 @@ export const PROFILE = {
   email: 'aashrithpandala@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/aashrith-pandala-2b7a34271',
   githubUrl: 'https://github.com/Aashrith-1',
-  portfolioUrl: 'https://aash-portfolio-1.netlify.app/',
+  portfolioUrl: 'https://aash-portfolio-two.vercel.app/',
   resumeUrl: ASSETS.resumePdf,
   aboutParagraph:
     "Pursuing my M.S. in Computer Science at the University at Buffalo, I build across AI/ML, computer vision, generative AI, scalable data pipelines, and interactive 3D web experiences. I love turning complex research into reliable, human-centered products that stand out. Let's build something extraordinary together!",

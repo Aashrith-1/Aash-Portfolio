@@ -161,6 +161,7 @@ export function Navbar() {
         <div className="flex items-center gap-2 shrink-0">
           <a
             href={PROFILE.resumeUrl}
+            download="Aashrith_Pandala_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden items-center gap-1.5 rounded-full border border-[#D7E2EA]/30 bg-[#14161A]/80 px-5 py-2 text-xs font-medium uppercase tracking-widest text-[#D7E2EA] whitespace-nowrap shrink-0 transition-all duration-200 hover:border-[#D7E2EA] hover:bg-[#D7E2EA] hover:text-[#0C0C0C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BBCCD7] md:inline-flex lg:text-sm"
@@ -227,6 +228,7 @@ export function Navbar() {
               })}
               <a
                 href={PROFILE.resumeUrl}
+            download="Aashrith_Pandala_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMobileOpen(false)}

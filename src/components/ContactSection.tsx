@@ -149,6 +149,7 @@ export function ContactSection() {
               </span>
               <a
                 href={PROFILE.resumeUrl}
+            download="Aashrith_Pandala_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-sm font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity hover:opacity-70"
