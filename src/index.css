@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Kanit", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #0C0C0C;
+  --color-slate-ink: #D7E2EA;
+  --color-silver-mist: #BBCCD7;
+  --color-steel-muted: #646973;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background-color: #0C0C0C;
+    font-family: "Kanit", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    color: #D7E2EA;
+  }
+
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    background-color: #0C0C0C;
+    font-family: "Kanit", system-ui, -apple-system, sans-serif;
+    color: #D7E2EA;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #646973 0%, #BBCCD7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.contact-pill-btn {
+  background: linear-gradient(
+    123deg,
+    #18011F 7%,
+    #B600A8 37%,
+    #7621B0 72%,
+    #BE4C00 100%
+  );
+  box-shadow:
+    0px 4px 4px rgba(181, 1, 167, 0.25),
+    4px 4px 12px #7721B1 inset;
+  outline: 2px solid #FFFFFF;
+  outline-offset: -3px;
+}
+
+.contact-pill-btn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.contact-pill-btn:active {
+  transform: translateY(0);
+}
+
+.contact-pill-btn:focus-visible {
+  outline: 2px solid #BBCCD7;
+  outline-offset: 4px;
+}
+
+/* Smooth float animation for hero portrait aura & subtle breathing motion */
+@keyframes subtle-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+.portrait-float {
+  animation: subtle-float 6s ease-in-out infinite;
+}
+
+/* Subtle dark radial vignette to dissolve all 4 portrait edges seamlessly into #0C0C0C */
+.portrait-vignette {
+  filter: brightness(0.92) contrast(1.08);
+  mask-image: radial-gradient(
+    ellipse 58% 68% at 50% 47%,
+    rgba(0, 0, 0, 1) 46%,
+    rgba(0, 0, 0, 0.72) 68%,
+    rgba(0, 0, 0, 0) 94%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 58% 68% at 50% 47%,
+    rgba(0, 0, 0, 1) 46%,
+    rgba(0, 0, 0, 0.72) 68%,
+    rgba(0, 0, 0, 0) 94%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .portrait-float {
+    animation: none;
+  }
+}
